@@ -5,7 +5,7 @@ The Joint Travel Regulations governs how the uniformed services and civilian emp
 
 The work and recommendations documented in this repository are a follow up from the JTR prototype from our [path analysis at the end of FY18](https://github.com/defense-travel-management-office/dtmo-jtr-prototype). The last prototype was a 2-day build using a Jekyll template from previous 18F projects that was designed to test the value of a web-based JTR.
 
-## How the JTR is currently used
+## How the JTR is used
 
 - as a reference guide for administrators
 - auditing
