@@ -8,7 +8,6 @@ The work and recommendations documented in this repository are a follow up from 
 ## How the JTR is currently used
 
 - as a reference guide for administrators
-- as a 
 - auditing
   - arbiter of policy
 
