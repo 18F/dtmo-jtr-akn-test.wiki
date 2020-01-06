@@ -23,6 +23,8 @@ Currently the JTR is managed and edited as `.docx` files for every chapter. Ever
 We suggest using a flavor of [Akoma Ntoso](http://www.akomantoso.org/) (AKN), an international XML standard for representing government documents, with a focus on staying consistent with US Legislative Markup—[further discussion](https://github.com/18F/dtmo-jtr-akn-test/wiki/Choosing-AKN-as-a-standard-format).
 
 ## Migrating the JTR from `.docx` to AKN
+![A flowchart of the recommended process of exporting the JTR from .docx to AKN.](https://github.com/18F/dtmo-jtr-akn-test/blob/master/wiki-docs/word-to-akn.png?raw=true)
+
 We recommend using mammoth.js with a custom style map to export the JTR from .docx to Markdown and then creating our own fork of md2an to export to Akoma Ntoso (AKN). While this is not the most flexible solution, it is the best balance of flexibility and efficiency for the JTR team’s limited development resources.
 See [Migrating from Word to AKN](https://github.com/18F/dtmo-jtr-akn-test/wiki/Exporting-Word-to-AKN) for next steps, and more details on the migration process.
 
@@ -34,13 +36,17 @@ With more resources, I would recommend using a browser-based editor such as [Cod
 
 
 ## Publishing
-Once the 
+One of the benefits of using AKN as the canonical format for the JTR is that the structure of the document becomes much easier to publish and update in many different formats. The most common way to transform XML to other formats is through [XSLT (eXtensible Stylesheet Language Transformations)](https://en.wikipedia.org/wiki/XSLT).
+
+
 
 ### Publishing to HTML
 
+We tested a [proof of concept](https://github.com/18F/dtmo-jtr-akn-test/blob/master/src/akn-to-html.xsl) on generating 
 
-- …to HTML
-- …PDF and print.
+### PDF and print
+
+
 
 ## Long-term vision
 
