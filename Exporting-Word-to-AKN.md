@@ -14,6 +14,7 @@ One of the hardest parts of moving the Joint Travel Regulations to a digital-fir
 We explored several potential paths for exporting the JTR from Word into AKN, including directly transforming the XML metadata within .docx files.
 
 #### mammoth.js and md2an (recommendation given the JTR team’s current capabilities)
+![A flowchart of the process to export the JTR from Word to AKN (described below).](https://github.com/18F/dtmo-jtr-akn-test/blob/master/wiki-docs/word-to-akn.png?raw=true)
 This uses two separate tools for migrating the JTR from Word to AKN.
 
 1. **Using mammoth.js to export from Word to Markdown**. This step simplifies the Word document while retaining much of the semantics of the styles. It will still require some manual processing afterward to remove extraneous Word markup. 
