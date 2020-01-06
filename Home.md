@@ -20,19 +20,7 @@ Currently the JTR is managed and edited as `.docx` files for every chapter. Ever
 
 ## Choosing Akoma Ntoso as the canonical format for the JTR
 
-We suggest using a flavor of [Akoma Ntoso](http://www.akomantoso.org/) (AKN), an international XML standard for representing government documents.
-
-### Benefits of AKN
-By using AKN as the canonical format, we can create a single-stream a Create Once Publish Everywhere strategy to publish and distribute to many different media and formats with minimal extra effort. This means that once a policy document is in AKN, publishing to the the web using HTML, generating PDFs for print, or even producing special offline versions (as a an offline HTML app) becomes relatively simple with minimal upkeep and updates to each version can be automated.
-
-Further, in consultation with the JTR team, many of the features that are cumbersome when maintaining and using the Word document and PDFs can be automated (such as numbering and providing anchor links for every chapter and section), providing searchable versions, providing links within a document while providing guidance, as well as providing timely updates without overburdening limited IT resources.
-
-### Drawbacks of using AKN
-
-There are two main drawbacks to using AKN.
-
-1. **XML is a technical format with a bit of a learning curve**, especially for users who are used to stylistic editors and formats (such as `.docx`) rather than semantic formats.
-1. **Most editorial tools for AKN and XML can be cumbersome for non-technical users**. Most XML editors are text editors with semantic highlighting, and while there are What You See is What You Mean editors, they do not have many of the features people expect from word processors.
+We suggest using a flavor of [Akoma Ntoso](http://www.akomantoso.org/) (AKN), an international XML standard for representing government documents, with a focus on staying consistent with US Legislative Markup—[further discussion](https://github.com/18F/dtmo-jtr-akn-test/wiki/Choosing-AKN-as-a-standard-format).
 
 ## Migrating the JTR from `.docx` to AKN
 We recommend using mammoth.js with a custom style map to export the JTR from .docx to Markdown and then creating our own fork of md2an to export to Akoma Ntoso (AKN). While this is not the most flexible solution, it is the best balance of flexibility and efficiency for the JTR team’s limited development resources.
