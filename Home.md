@@ -34,19 +34,27 @@ While XML can be an intimidating format for non-technical editors, we recommend 
 
 With more resources, I would recommend using a browser-based editor such as [Code Mirror](https://codemirror.net/) that would also provide What You See is What You Mean functionality.
 
-
 ## Publishing
-One of the benefits of using AKN as the canonical format for the JTR is that the structure of the document becomes much easier to publish and update in many different formats. The most common way to transform XML to other formats is through [XSLT (eXtensible Stylesheet Language Transformations)](https://en.wikipedia.org/wiki/XSLT).
 
+One of the benefits of using AKN as the canonical format for the JTR is that the structure of the document becomes much easier to publish and update in many different formats. The most common way to transform XML to other formats is through [XSLT (eXtensible Stylesheet Language Transformations)](https://en.wikipedia.org/wiki/XSLT). Once the XSLT is built and tested, 
 
+![Flowchart of the new publishing process for AKN to HTML and print.](https://github.com/18F/dtmo-jtr-akn-test/blob/master/wiki-docs/publishing.png?raw=true)
 
 ### Publishing to HTML
 
-We tested a [proof of concept](https://github.com/18F/dtmo-jtr-akn-test/blob/master/src/akn-to-html.xsl) on generating 
+During this project we were able to successfully tested a [proof of concept](https://github.com/18F/dtmo-jtr-akn-test/blob/master/src/akn-to-html.xsl) that was able to transform a section of the JTR into HTML. With XSLT we would also be able to automate many features that are currently manually created in the Word document and PDF including:
 
-### PDF and print
+- Automatically numbering sections, subsections, figures, and lists.
+- Automatically generating unique anchors and links for every paragraph in the document—including potentially creating canonical links for different versions of the document.
 
+### PDF and low/no bandwidth usages
 
+It is also necessary that people without internet connections and in low-bandwidth situations have a way to use a copy of the JTR. There are several methods that could be used to publish offline or printable versions of the JTR including:
+
+- Converting to epub.
+- Producing XML for InDesign.
+- Producing LaTeX to typeset to PDF.
+- Using the web version with print stylesheet for PDF.
 
 ## Long-term vision
 
