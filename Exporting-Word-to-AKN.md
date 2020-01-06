@@ -38,6 +38,10 @@ mammoth.js and md2an|Less custom code, less human intervention on the .docx docu
 Pandoc|Single step process, a custom writer for exporting from Word could potentially allow |Requires knowledge of [lua](http://www.lua.org/)
 XSLT transformations|Directly transforms `.docx` XML to AKN, potential to make this a repeatable process|Writing workable XSLT requires specialized knowledge of XSLT and `.docx`-flavored XML and would be extremely tedious. Everything would have be custom-written and would not be able to reused for other projects. 
 
+## Further considerations
+
+While AKN provides a standard document architecture and set of schema, it is flexible in how strict document mark up needs to be. This means that the development and policy team will need to decide how granular and strictly the document should be marked up.
+
 ### Styles
 The following are a compilation of styles found in the JTR (this may not capture every minor custom case, but does include every major style)
 
