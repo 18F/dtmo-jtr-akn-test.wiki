@@ -34,6 +34,8 @@ While XML can be an intimidating format for non-technical editors, we recommend 
 
 With more resources, I would recommend using a browser-based editor such as [Code Mirror](https://codemirror.net/) that would also provide What You See is What You Mean functionality.
 
+[Add text about git annotations and tracking changes.]
+
 ## Publishing
 
 One of the benefits of using AKN as the canonical format for the JTR is that the structure of the document becomes much easier to publish and update in many different formats. The most common way to transform XML to other formats is through [XSLT (eXtensible Stylesheet Language Transformations)](https://en.wikipedia.org/wiki/XSLT). Once the XSLT is built and tested, 
