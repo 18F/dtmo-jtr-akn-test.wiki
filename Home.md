@@ -32,6 +32,8 @@ While XML can be an intimidating format for non-technical editors, we recommend 
 
 With more resources, I would recommend using a browser-based editor such as [Code Mirror](https://codemirror.net/) that would also provide What You See is What You Mean functionality.
 
+Since this system would use git to manage track changes and updates to the JTR, we would be able to use git commit messages as a way to record what changes happened and why for future reference.
+
 [Add text about git annotations and tracking changes.]
 
 ## Publishing
