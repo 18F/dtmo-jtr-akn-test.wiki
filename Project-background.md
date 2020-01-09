@@ -1,5 +1,3 @@
-# Project background
-
 ## What is the JTR
 The Joint Travel Regulations governs how the uniformed services and civilian employees of the DOD travel.
 
